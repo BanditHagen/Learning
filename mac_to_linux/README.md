@@ -37,7 +37,7 @@ Använd balenaEtcher för att flasha Kali Linux ISO på USB-minnet.
 2. Genomför nödvändiga steg och konfigurationer
 3. Slutför installationen
 
-## ⚠️ Viktiga lärdomar:
+## Viktiga lärdomar:
 
 ### Problemet jag stötte på
 Processen i sig är relativt enkel och rak. Men jag var ivrig att komma igång och funderade inte på vilken information jag skulle behöva från maskinen **innan** jag började.
